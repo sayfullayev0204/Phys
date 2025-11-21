@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+
+{% block title %}Muallif - DISCRETE STRUCTURES{% endblock %}
+
+{% block content %}
+<style>
+    .page-header {
+        background: #f8f9fa;
+        padding: 24px 32px 12px 32px;
+        border-radius: 8px;
+        margin-bottom: 24px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .breadcrumb {
+        font-size: 15px;
+        color: #6c757d;
+        margin-top: 8px;
+    }
+    .author-info {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        padding: 32px;
+        max-width: 900px;
+        margin: 0 auto 32px auto;
+    }
+    .author-info h2, .author-info h3 {
+        color: #007bff;
+        margin-top: 0;
+    }
+    .author-info ul {
+        list-style: none;
+        padding-left: 0;
+        margin-bottom: 24px;
+    }
+    .author-info ul li {
+        padding: 6px 0;
+        border-bottom: 1px solid #f0f0f0;
+        font-size: 16px;
+    }
+    .author-info ul li:last-child {
+        border-bottom: none;
+    }
+    .author-info strong {
+        color: #343a40;
+        min-width: 220px;
+        display: inline-block;
+    }
+    @media (max-width: 800px) {
+        .author-info {
+            padding: 16px;
+            max-width: 98vw;
+        }
+        .page-header {
+            padding: 12px 8px 8px 8px;
+        }
+    }
+</style>
+<div class="page-header">
+    <h1>Muallif</h1>
+    <nav class="breadcrumb">
+        <i class="fas fa-home"></i>
+        <a href="{% url 'home' %}">Bosh sahifa</a>
+        <span>/</span>
+        <span>Muallif</span>
+    </nav>
+</div>
+<div class="author-info">
+    <h2>Muallif haqida</h2>
+    <p>Bu loyiha Fizika fanini o'rganish uchun mo'ljallangan. Loyiha doirasida turli xil nazorat testlari, fan ma'lumotlari va meyyoriy hujjatlar taqdim etiladi.</p>
+    <hr>
+    <h3>Ma’lumotnoma</h3>
+    <ul>
+        <!-- Agar yangi rasm bo'lsa, bu yerni o'zgartiring yoki mavjud rasm qoldiring -->
+        <img src="/media/user.jpg" alt="Mavlonova Xilola Jumayevna" style="max-width:200px; border-radius:8px; margin-bottom:20px;">
+        <li><strong>F.I.Sh:</strong> Mavlonova Xilola Jumayevna</li>
+        <li><strong>Tug‘ilgan yili:</strong> 04.09.1985</li>
+        <li><strong>Tug‘ilgan joyi:</strong> Qashqadaryo viloyati, Qarshi tumani</li>
+        <li><strong>Millati:</strong> o‘zbek</li>
+        <li><strong>Partiyaviyligi:</strong> yo‘q</li>
+        <li><strong>Ma’lumoti:</strong> oliy</li>
+        <li><strong>Tamomlagan:</strong> Qarshi Davlat Universiteti Fizika-matematika fakulteti</li>
+        <li><strong>Mutaxassisligi:</strong> fizik</li>
+        <li><strong>Ilmiy darajasi:</strong> yo‘q</li>
+        <li><strong>Ilmiy unvoni:</strong> yo‘q</li>
+        <li><strong>Chet tillari:</strong> ingliz tili</li>
+        <li><strong>Davlat mukofotlari:</strong> yo‘q</li>
+        <li><strong>Deputatlik/saylanadigan organlar a’zosi:</strong> yo‘q</li>
+    </ul>
+
+    <h3>Mehnat faoliyati</h3>
+    <ul>
+        <li>2005-2009 yy. — Qarshi davlat universiteti talabasi</li>
+        <li>2011-2013 yy. — Qarshi davlat universiteti talabasi</li>
+        <li>2009-2016 yy. — Qarshi tuman servis tadbirkorlik kolleji o‘qituvchisi</li>
+        <li>2016-2017 yy. — Qarshi tuman 19-maktab o‘qituvchisi</li>
+        <li>2017-2021 yy. — Qarshi muhandislik iqtisodiyot instituti “Umumiy fizika” kafedrasining laboratoriya mudiri</li>
+        <li>2021-2022 yy. — Qarshi muhandislik iqtisodiyot instituti “Fizika va elektronika” kafedrasining laboranti</li>
+        <li>2022-2023 yy. — Qarshi muhandislik iqtisodiyot instituti “Umumiy fizika” kafedrasi stajyor o‘qituvchisi</li>
+        <li>2025 yil martdan hozirgacha — Qarshi davlat texnika universiteti “Tabiiy fanlar” kafedrasi stajyor o‘qituvchisi</li>
+    </ul>
+
+</div>
+{% endblock %}
